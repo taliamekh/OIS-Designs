@@ -21,4 +21,4 @@ Theme columns show **accepted distinct designs**, not recolour exports. Themes s
 
 The full row inventory, including excluded variants and their canonical family links, is [`furniture/catalogue-v2/inventory.csv`](../../furniture/catalogue-v2/inventory.csv). Source briefs are `catalogue_inventory.py`; exact delivered files, hashes, dimensions, performance and review status are in `manifest.json`.
 
-Next quality gates: resolve flagged geometry/near-duplicates; add real bounded material maps and tested LODs; compare room/theme contact sheets; verify renderer import/material overrides and a 40-item fixture. Expo/native/device evidence remains separate.
+The library milestone passed with the immutable release in `furniture/releases/library-2026-11-10-r1/`. Current hash-bound format/contact/visual/duplicate and browser proofs are summarized in `LIBRARY_HANDOFF.md`. The overall overnight work continues in original Phase 3; Expo/native/device evidence remains separate.

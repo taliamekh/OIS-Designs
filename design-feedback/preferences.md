@@ -1,5 +1,10 @@
 # Confirmed preferences and corrections
 
+## November 11, 2026 — Unity room-scanning role
+
+- Talia is building the Unity app independently. A separate company team is developing the scanning code, which she has not received yet. She has no in-person access to teammates. Keep app development and test builds moving before scanner integration.
+- Explain the solo Windows workflow in point form, with iPhone first and Android support planned. Use the cloud build and direct device testing route without relying on another person's hardware.
+
 ## November 9, 2026 — GitHub and original phase tracking
 
 - Publish code and plan checkpoints consistently to `https://github.com/taliamekh/OIS-Designs.git` under the verified `taliamekh` GitHub identity, never an anonymous placeholder author.

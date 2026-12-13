@@ -15,9 +15,9 @@ Count method: curated construction briefs; no colour/size/mirror counts; canonic
 
 Blender 5.2.2 exports + bundled Python structural audit. Run `furniture/scripts/audit_catalogue_v2.py`; inspect `catalogue-v2/geometry-audit.json` for its exact audited count, errors and duplicate groups. Visual decisions are in `catalogue-v2/visual-decisions.json`.
 
-Current production: all-room geometry batches, followed by seating/table/intersection corrections, richer materials, LOD and interoperability tests. See `INTEGRATION.md` for room aliases and immutable revision handling. Old 0.2.0 geometry remains on disk when replaced by a new version; historical manifests exclude it from new-design counts.
+Library milestone: complete internally reviewed release, bounded generated maps, eight reviewed distance LODs on five models, exact support/format/visual/duplicate proofs and all-model browser import checks. `LIBRARY_HANDOFF.md` and the immutable release bind the evidence. This chat now leads original Phase 3 spatial views under `spatial/` and `docs/spatial/`.
 
-Known review themes: curved cushion/shell intersection, shaped-table support fit, wine-divider clipping and visible canopy fabric are under correction before acceptance. Plain material factors are still used in the first candidates. Poly Haven API returned HTTP 403; external models remain research candidates, not falsely claimed imports.
+Historical correction notes remain in production logs and archived decisions. Current live rows have matching reviewed successors; do not interpret earlier rework as defects in the immutable accepted release. Native/device performance and user appearance approvals remain separate.
 
 ## Frozen textured interoperability fixture
 

@@ -1,0 +1,27 @@
+{
+  "checkedAtUtc": "2026-11-10T04:25:45.258584+00:00",
+  "manifestSha256": "08adad17a20822662bed17e37fae7ff8b3b2555f144294d5dbd3e6dfb5e55a3c",
+  "stableManifest": true,
+  "acceptedRows": 345,
+  "counts": {
+    "single": 342,
+    "explicitExceptions": 3,
+    "missing": 0
+  },
+  "issues": [],
+  "duplicateFingerprintGroups": {
+    "geometryHash": [],
+    "normalizedMirrorGeometryHash": []
+  },
+  "exceptionExample": {
+    "id": "ois.design.nested-oval-tables",
+    "sha256": "673abc26aca39f5216f3c1b68f262899e6106d7ef685c3bc89e7063b834fbb43",
+    "version": "0.7.8",
+    "sourceModelSha256": "5144b59a66ae598a42556cf0a9250623497f5a0fb971594c2e618a25afe22614",
+    "componentCount": 2,
+    "reviewSheetSha256": "c0c2499849580c553f9d1960c08bc1271df85a1f29bf6b2ba3d6d47300b7c559",
+    "acceptedReason": "Two intentionally separate nesting tables. Each top has its own connected support frame, clearance is visible in front/back rendered review, and both source components rest on z=0.",
+    "reviewedAtUtc": "2026-11-10T04:13:25Z"
+  },
+  "limits": "Metadata/report bindings and fingerprint consistency, not independent contact geometry or visual-design proof."
+}

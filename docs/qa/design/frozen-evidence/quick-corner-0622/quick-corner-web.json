@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-11-10T06:41:43.928Z",
+  "evidence": "Actual quick/repeat door stamping near a thick perpendicular corner, clear-aperture clamp feedback and oneUndo per stamp. Browser, not native.",
+  "checks": [
+    {
+      "id": "quick-stamp-clamps-clear-frame-and-hole",
+      "pass": true,
+      "observed": {
+        "offset": 0.1975,
+        "width": 0.9,
+        "error": null
+      }
+    },
+    {
+      "id": "clamp-gives-concrete-feedback",
+      "pass": true
+    },
+    {
+      "id": "first-stamp-one-history-step",
+      "pass": true
+    },
+    {
+      "id": "repeat-tool-remains-ready",
+      "pass": true
+    },
+    {
+      "id": "second-stamp-needs-no-new-picker",
+      "pass": true
+    },
+    {
+      "id": "one-undo-removes-only-last-stamp",
+      "pass": true
+    },
+    {
+      "id": "next-undo-restores-original-floor-exactly",
+      "pass": true
+    },
+    {
+      "id": "redo-restores-exact-clamped-opening",
+      "pass": true
+    },
+    {
+      "id": "cold-reload-preserves-opening-history",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "ui": {
+    "id": "qa-web-2026-11-10T06-22-15-093Z",
+    "provenanceSha256": "3bfd3abb6a1983320075cc97df406b49abdde62022ee508b29b476bec126d86d",
+    "sourceMapPass": true,
+    "compiledSourceMatchCount": 59,
+    "editor": {
+      "sha256": "7a742a0b17a97f538df59855ee866d170947139670438d98138e5b524bd74519"
+    },
+    "geometry": {
+      "sha256": "a25eee6dd2a21d613781ff0d1514764bccde7769eefc50ab3cffa26ec569246b"
+    }
+  },
+  "completed": true,
+  "passed": 9,
+  "failed": 0
+}

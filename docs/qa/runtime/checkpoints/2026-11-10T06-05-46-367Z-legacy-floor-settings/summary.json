@@ -1,0 +1,129 @@
+{
+  "at": "2026-11-10T06:05:46.367Z",
+  "status": "open",
+  "id": "RUNTIME-015",
+  "priority": "P2",
+  "sourceHash": "97ff607ce0fd482cf8fbf2b04ce132522f8be8ba11b0b99c1ddd5fbeb20bcf84",
+  "compiledSourceMatches": 59,
+  "domainSourceHashes": {
+    "docs/qa/runtime/runs/2026-11-10T04-49-58-665Z-frozen-web/project/src/domain/project.ts": "7786d523a0341bc5781187e03c5d004915bd8e58dce4ac83d8dd7e0af6257b6f",
+    "docs/qa/runtime/runs/2026-11-10T04-49-58-665Z-frozen-web/project/src/domain/types.ts": "e818a704afc0cc972978dbdea369429ca33af346cced16f68eb88ccc1f5a42e5",
+    "docs/qa/runtime/runs/2026-11-10T04-49-58-665Z-frozen-web/project/src/domain/geometry.ts": "d39a47ba5606406a01b7ba1690e18df0fe8b4055cf3fbe70f0cd3b89d5299b90",
+    "docs/qa/runtime/runs/2026-11-10T04-49-58-665Z-frozen-web/project/src/domain/persistence.ts": "ac166d419b677611c1b32d17fa0ddb9021d20f19cf3614fbd0e39719681e50ee",
+    "mobile/src/domain/project.ts": "9bcc998a564bec55e43ba72139afdfec6d4f1fd715c2803d8597b17f9afa8ccc",
+    "mobile/src/domain/types.ts": "e818a704afc0cc972978dbdea369429ca33af346cced16f68eb88ccc1f5a42e5",
+    "mobile/src/domain/geometry.ts": "0c3a99288b3dc0d44f78168c5b036690c4d716b8b1f578c3b46aba4f06545244",
+    "mobile/src/domain/construction.ts": "d248539e57f44afab413bc42ce49b6ea0e3a6f7bb6ace675757457ea651dff53",
+    "mobile/src/domain/persistence.ts": "ac166d419b677611c1b32d17fa0ddb9021d20f19cf3614fbd0e39719681e50ee",
+    "mobile/src/domain/roomMove.ts": "2a0c95b6911792dbaa0fb8ffddd10244c53ad756748d917aa1ec447a4fde48ab"
+  },
+  "fixture": {
+    "file": "fixture.json",
+    "sha256": "a0ac83ea6c8464488af0fd18628b5139ad80c3a1e194ca1a3c2560b19af0697e",
+    "bytes": 2100
+  },
+  "asset": {
+    "id": "ois.calm-oak.kitchen-base",
+    "version": "0.1.0",
+    "sha256": "50feb5b77773185282de5a3694f6e764d5f2e87b323f906aa394c6187669928a"
+  },
+  "sourceCases": [
+    {
+      "id": "untouched",
+      "command": {
+        "type": "floor-settings",
+        "floorId": "floor-mwaa385v-1o2oyp2",
+        "name": "Ground floor",
+        "elevation": 0,
+        "ceiling": 2.7,
+        "alignment": {
+          "x": 0,
+          "z": 0
+        }
+      },
+      "oldError": null,
+      "currentError": "Kitchen base cabinet: Keep the furniture clear of the physical wall.",
+      "oldPast": 1,
+      "currentPast": 0,
+      "currentOriginalHistoryIdentity": true
+    },
+    {
+      "id": "name-only",
+      "command": {
+        "type": "floor-settings",
+        "floorId": "floor-mwaa385v-1o2oyp2",
+        "name": "Renamed old floor",
+        "elevation": 0,
+        "ceiling": 2.7,
+        "alignment": {
+          "x": 0,
+          "z": 0
+        }
+      },
+      "oldError": null,
+      "currentError": "Kitchen base cabinet: Keep the furniture clear of the physical wall.",
+      "oldPast": 1,
+      "currentPast": 0,
+      "currentOriginalHistoryIdentity": true
+    },
+    {
+      "id": "alignment-only",
+      "command": {
+        "type": "floor-settings",
+        "floorId": "floor-mwaa385v-1o2oyp2",
+        "name": "Ground floor",
+        "elevation": 0,
+        "ceiling": 2.7,
+        "alignment": {
+          "x": 1,
+          "z": -2
+        }
+      },
+      "oldError": null,
+      "currentError": "Kitchen base cabinet: Keep the furniture clear of the physical wall.",
+      "oldPast": 1,
+      "currentPast": 0,
+      "currentOriginalHistoryIdentity": true
+    },
+    {
+      "id": "elevation-only",
+      "command": {
+        "type": "floor-settings",
+        "floorId": "floor-mwaa385v-1o2oyp2",
+        "name": "Ground floor",
+        "elevation": 3.2,
+        "ceiling": 2.7,
+        "alignment": {
+          "x": 0,
+          "z": 0
+        }
+      },
+      "oldError": null,
+      "currentError": "Kitchen base cabinet: Keep the furniture clear of the physical wall.",
+      "oldPast": 1,
+      "currentPast": 0,
+      "currentOriginalHistoryIdentity": true
+    }
+  ],
+  "oldPlacementError": null,
+  "newPhysicalPlacementError": "Keep the furniture clear of the physical wall.",
+  "safeControl": null,
+  "ui": {
+    "unchanged": "- button \"Back\":\n- generic: Runtime QA legacy floor settings\n- button \"Settings\":\n- button \"Choose room, current Kitchen\":\n  - generic: Kitchen\n- button \"View 2D\":\n  - generic: 2D\n- button \"View 3D\":\n  - generic: 3D\n- button \"View Walk\":\n  - generic: Walk\n- generic: \"Kitchen base cabinet: Keep the furniture clear of the physical wall.\"\n- button \"Dismiss message\":\n- generic: Floors and rooms\n- button \"Expand panel\":\n- button \"Close Floors and rooms\":\n- generic: Ground floor · 0.00 m\n- button \"Kitchen\":\n  - generic: Kitchen\n- button \"View all floors\":\n  - generic: View all floors\n- generic: Floor alignment and defaults\n- generic: X alignment (m)\n- textbox \"X alignment (m)\": \"0.000\"\n- generic: Z alignment (m)\n- textbox \"Z alignment (m)\": \"0.000\"\n- generic: Floor elevation (m)\n- textbox \"Floor elevation (m)\": \"0.000\"\n- generic: Default ceiling (m)\n- textbox \"Default ceiling (m)\": \"2.700\"\n- button \"Apply to Ground floor\" [active]:\n  - generic: Apply to Ground floor\n- generic: New floor name\n- textbox \"New floor name\": New floor\n- generic: New floor elevation (m)\n- textbox \"New floor elevation (m)\": \"3.000\"\n- button \"Create floor with room\":\n  - generic: Create floor with room\n- generic: Use room jumping to change floors. Stair traversal is not available without connected stair/opening geometry.",
+    "alignment": "- button \"Back\":\n- generic: Runtime QA legacy floor settings\n- button \"Settings\":\n- button \"Choose room, current Kitchen\":\n  - generic: Kitchen\n- button \"View 2D\":\n  - generic: 2D\n- button \"View 3D\":\n  - generic: 3D\n- button \"View Walk\":\n  - generic: Walk\n- generic: \"Kitchen base cabinet: Keep the furniture clear of the physical wall.\"\n- button \"Dismiss message\":\n- generic: Floors and rooms\n- button \"Expand panel\":\n- button \"Close Floors and rooms\":\n- generic: Ground floor · 0.00 m\n- button \"Kitchen\":\n  - generic: Kitchen\n- button \"View all floors\":\n  - generic: View all floors\n- generic: Floor alignment and defaults\n- generic: X alignment (m)\n- textbox \"X alignment (m)\": \"1\"\n- generic: Z alignment (m)\n- textbox \"Z alignment (m)\": \"-2\"\n- generic: Floor elevation (m)\n- textbox \"Floor elevation (m)\": \"0.000\"\n- generic: Default ceiling (m)\n- textbox \"Default ceiling (m)\": \"2.700\"\n- button \"Apply to Ground floor\" [active]:\n  - generic: Apply to Ground floor\n- generic: New floor name\n- textbox \"New floor name\": New floor\n- generic: New floor elevation (m)\n- textbox \"New floor elevation (m)\": \"3.000\"\n- button \"Create floor with room\":\n  - generic: Create floor with room\n- generic: Use room jumping to change floors. Stair traversal is not available without connected stair/opening geometry.",
+    "elevation": "- button \"Back\":\n- generic: Runtime QA legacy floor settings\n- button \"Settings\":\n- button \"Choose room, current Kitchen\":\n  - generic: Kitchen\n- button \"View 2D\":\n  - generic: 2D\n- button \"View 3D\":\n  - generic: 3D\n- button \"View Walk\":\n  - generic: Walk\n- generic: \"Kitchen base cabinet: Keep the furniture clear of the physical wall.\"\n- button \"Dismiss message\":\n- generic: Floors and rooms\n- button \"Expand panel\":\n- button \"Close Floors and rooms\":\n- generic: Ground floor · 0.00 m\n- button \"Kitchen\":\n  - generic: Kitchen\n- button \"View all floors\":\n  - generic: View all floors\n- generic: Floor alignment and defaults\n- generic: X alignment (m)\n- textbox \"X alignment (m)\": \"0\"\n- generic: Z alignment (m)\n- textbox \"Z alignment (m)\": \"0\"\n- generic: Floor elevation (m)\n- textbox \"Floor elevation (m)\": \"3.2\"\n- generic: Default ceiling (m)\n- textbox \"Default ceiling (m)\": \"2.700\"\n- button \"Apply to Ground floor\" [active]:\n  - generic: Apply to Ground floor\n- generic: New floor name\n- textbox \"New floor name\": New floor\n- generic: New floor elevation (m)\n- textbox \"New floor elevation (m)\": \"3.000\"\n- button \"Create floor with room\":\n  - generic: Create floor with room\n- generic: Use room jumping to change floors. Stair traversal is not available without connected stair/opening geometry."
+  },
+  "backup": {
+    "bytes": 2100,
+    "sha256": "a0ac83ea6c8464488af0fd18628b5139ad80c3a1e194ca1a3c2560b19af0697e",
+    "exact": true
+  },
+  "console": [],
+  "screenshot": {
+    "file": "legacy-floor-unchanged-rejected390.png",
+    "sha256": "feb714352964f1a60f5fb22318ba94140a87efd97ecb1a1196f2e1f629d34a61",
+    "bytes": 28306
+  },
+  "scope": "Currentfrozenproduction-source-bound actualbrowserUI source97ff60759compiled modules,not native/physicalclaim. Cabinet0.1identity/pose unchanged; newphysicalplacement rejectionisexpectedandmustremain.",
+  "qualification": "Blocked neutral editing of a recoverable legacy overlap,not corruption;stricter new placement rejection is correct and must remain. No production fix or native acceptance claimed."
+}

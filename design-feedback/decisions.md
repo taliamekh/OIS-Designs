@@ -1,5 +1,17 @@
 # Design decisions and open review
 
+## November 13, 2026 — separate Unity rebuild
+
+- Talia chose a Windows-first Unity rebuild in a separate project folder and GitHub repository. Use the Unity Editor and Device Simulator for PC testing, with Unity Remote 5 for early phone touch previews. Start with iPhone and design for supported Android phones. The employer funds signed iPhone testing after a working demo.
+- Talia is the solo app developer. A separate company team owns scanning and will supply code for her to integrate. Plan with fixtures while that deliverable is pending.
+- Use the original **OIS app plan and phone mockups** chat and its Round 3 artifacts for the visual design. The Unity app should closely follow Home Planner’s room-design and furnishing workflows while carrying forward OIS’s existing visuals and confirmed controls.
+- Work in 14 phases with review between them. The first three are research and planning, reuse audit of the old checkout and repo, and recreation of the existing visual design. Deliver editable 2D/3D floor-plan recreation from an actual uploaded image or PDF. End the plan before scanner implementation.
+- Put the handoff in the new project’s orchestrator chat. It creates and coordinates specialist chats and integrates their results into the new Unity GitHub repo. See [Unity project handoff](../docs/planning/UNITY_PROJECT_HANDOFF.md).
+
+## November 11, 2026 — Unity iPhone build clarification
+
+Unity development can happen on Windows. A local iOS build uses Xcode on macOS, and a shared Mac or cloud macOS build service can produce an installable iPhone build with Apple signing. Expo Go runs the current Expo app on iPhone. The Unity option is under discussion, and a migration decision remains open.
+
 ## November 9, 2026 — queued 3D space and house-view phase
 
 After completing the furniture library, its existing chat leads the full 3D furnishing/whole-house viewing phase, using the verified Home Planner reference. See `docs/coordination/NEXT_SPATIAL_PHASE.md`. The app already has a 3D placement/Walk/overview foundation; this phase extends and integrates it. Exact view presets, controls and visual styling remain proposals, while app-file ownership and independent QA stay coordinated.
